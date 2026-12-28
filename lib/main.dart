@@ -1,6 +1,7 @@
+
+import 'package:flutter/material.dart';
 import 'signup_page.dart';
 import 'home_page.dart';
-import 'package:flutter/material.dart';
 
 void main() {
   runApp(const TripOrganizerApp());
@@ -17,6 +18,7 @@ class TripOrganizerApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
         scaffoldBackgroundColor: Colors.white,
+        useMaterial3: true,
       ),
       home: const LoginPage(),
     );
@@ -60,9 +62,10 @@ class _LoginPageState extends State<LoginPage> {
         ),
       );
     } else {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Login page is working!'),
+      Navigator.pushReplacement(
+        context,
+        MaterialPageRoute(
+          builder: (context) => const HomePage(),
         ),
       );
     }
@@ -80,7 +83,6 @@ class _LoginPageState extends State<LoginPage> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-
               const SizedBox(height: 25),
 
               Center(
@@ -247,23 +249,23 @@ class _LoginPageState extends State<LoginPage> {
                 mainAxisAlignment: MainAxisAlignment.center,
                 children: [
                   const Text("Don't have an account?"),
-                TextButton(
-  onPressed: () {
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (context) => const SignupPage(),
-      ),
-    );
-  },
-  child: const Text(
-    'Sign Up',
-    style: TextStyle(
-      fontWeight: FontWeight.bold,
-      color: Color(0xFF1565C0),
-    ),
-  ),
-),
+                  TextButton(
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const SignupPage(),
+                        ),
+                      );
+                    },
+                    child: const Text(
+                      'Sign Up',
+                      style: TextStyle(
+                        fontWeight: FontWeight.bold,
+                        color: Color(0xFF1565C0),
+                      ),
+                    ),
+                  ),
                 ],
               ),
             ],
