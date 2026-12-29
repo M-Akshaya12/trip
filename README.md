@@ -1,17 +1,10 @@
-# trip_organizer
+Student Details
 
-A new Flutter project.
+Register Number : 720824103012
 
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Full Name: M. Akshaya
+2. College Name: Hindusthan Institute Of Technology
+3. Department: Computer Science and Engineering (CSE)
+4. Year / Semester: 3rd Year/6th SEM
+5. Project Name: Trip Organizer App 2026
+6. GitHub Username: M-Akshaya12
